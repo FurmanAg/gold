@@ -1,0 +1,47 @@
+.services {
+  text-align: center;
+  padding: 80px 50px;
+}
+
+.services-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 60px;
+}
+
+.services-grid {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.service-item {
+  max-width: 260px;
+  text-align: center;
+}
+
+.service-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #ffd000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: #ffd000;
+  font-size: 32px;
+}
+
+.service-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.service-text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
